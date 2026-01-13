@@ -31,11 +31,7 @@ twitter: UNDP
 github: undp
 
 # Theme settings
-theme: minima
-minima:
-  social_links:
-    twitter: UNDP
-    github: undp
+# Note: Using custom layout and CSS, not a Jekyll theme
 
 # Exclude from processing
 exclude:
