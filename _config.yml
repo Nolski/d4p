@@ -1,0 +1,48 @@
+# Site Configuration
+title: Digital for Planet
+description: Accelerating Planetary Health with AI and Digital Public Infrastructure
+baseurl: ""
+url: "https://digital4planet.undp.org"
+email: digital4planet@undp.org
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: About DPGs & DPI
+    url: /about/
+  - title: Our DPGs
+    url: /dpgs/
+  - title: Integration
+    url: /integration/
+  - title: Contact
+    url: /contact/
+
+# Social/Contact
+twitter: UNDP
+github: undp
+
+# Theme settings
+theme: minima
+minima:
+  social_links:
+    twitter: UNDP
+    github: undp
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/

@@ -1,0 +1,41 @@
+<header class="site-header">
+    <div class="header-top">
+        <div class="container">
+            <div class="header-top-content">
+                <div class="un-branding">
+                    <span class="un-text">United Nations</span>
+                </div>
+                <div class="header-links">
+                    <a href="https://www.undp.org" class="undp-link">UNDP.org</a>
+                    <span class="separator">|</span>
+                    <a href="#contact" class="contact-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="main-navigation">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="{{ '/' | relative_url }}" class="logo-link">
+                        <span class="logo-text">Digital for Planet</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    {% for item in site.navigation %}
+                    <li class="nav-item">
+                        <a href="{{ item.url | relative_url }}" class="nav-link {% if page.url == item.url %}active{% endif %}">
+                            {{ item.title }}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
