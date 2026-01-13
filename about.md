@@ -35,7 +35,7 @@ description: Understanding Digital Public Goods and Digital Public Infrastructur
                     <strong>Digital Public Infrastructure (DPI)</strong> refers to foundational digital systems that enable essential services for citizens, businesses, and governments. Like physical infrastructure (roads, electricity grids), DPI provides the digital foundation that multiple applications and services can build upon.
                 </p>
                 <p>
-                    DPI typically includes three core components:
+                    DPI typically includes three core components <strong>(these components seem useful but may not be correct, what do you think?)</strong>:
                 </p>
                 <div class="dpi-components">
                     <div class="dpi-component">
@@ -88,7 +88,7 @@ description: Understanding Digital Public Goods and Digital Public Infrastructur
                 
                 <h2>The Planet Stack Approach</h2>
                 <p>
-                    UNDP's "Planet Stack" approach replaces siloed, fragmented systems with interoperable platforms that integrate climate, biodiversity, land, and geospatial data. This unlocks:
+                    UNDP's "Planet Stack" approach replaces siloed, fragmented systems with interoperable DPGs that integrate climate, biodiversity, land, and geospatial data. This unlocks:
                 </p>
                 <ul>
                     <li><strong>Collaboration</strong>: Different stakeholders can work together seamlessly</li>

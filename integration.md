@@ -7,7 +7,7 @@ description: How our Digital Public Goods work together as integrated Digital Pu
 <section class="page-header">
     <div class="container">
         <h1 class="page-title">Integrated Digital Public Infrastructure</h1>
-        <p class="page-subtitle">How our platforms work together to accelerate climate action</p>
+        <p class="page-subtitle">How our DPGs work together to accelerate climate action</p>
     </div>
 </section>
 
@@ -17,40 +17,40 @@ description: How our Digital Public Goods work together as integrated Digital Pu
             <article class="content-article">
                 <h2>Why Integration Matters</h2>
                 <p>
-                    While each platform can operate independently, their true power emerges when they work together as an integrated Digital Public Infrastructure. Integration enables shared services, automated workflows, and unified reporting that accelerate climate action while reducing costs and complexity.
+                    While each DPG can operate independently, their true power emerges when they work together as an integrated Digital Public Infrastructure. Integration enables shared services, automated workflows, and unified reporting that accelerate climate action while reducing costs and complexity.
                 </p>
                 
                 <h2>Shared Foundation Services</h2>
                 <p>
-                    When integrated, these platforms can share common infrastructure:
+                    When integrated, these DPGs can share common infrastructure:
                 </p>
                 
                 <div class="integration-services">
                     <div class="service-item">
                         <h3>1. Identity & Access Management</h3>
                         <p>
-                            A unified identity system allows users to access all platforms with a single login, reducing complexity and improving security. Users can seamlessly move between Monbo, PES, Carbon Registry, and NCTP without managing multiple accounts.
+                            A unified identity system allows users to access all DPGs with a single login, reducing complexity and improving security. Users can seamlessly move between Monbo, PES, Carbon Registry, and NCTP without managing multiple accounts.
                         </p>
                     </div>
                     
                     <div class="service-item">
                         <h3>2. Geospatial Services</h3>
                         <p>
-                            Shared geospatial capabilities enable all platforms to visualize and analyze location-based data consistently, from farm boundaries to project locations to contracted areas. This eliminates duplication and ensures consistent mapping across all tools.
+                            Shared geospatial capabilities enable all DPGs to visualize and analyze location-based data consistently, from farm boundaries to project locations to contracted areas. This eliminates duplication and ensures consistent mapping across all tools.
                         </p>
                     </div>
                     
                     <div class="service-item">
                         <h3>3. Payment Infrastructure</h3>
                         <p>
-                            Payment capabilities from PES can be extended to support carbon credit purchases, climate action incentives, and other climate finance flows across all platforms. This creates a unified payment system for all climate-related transactions.
+                            Payment capabilities from PES can be extended to support carbon credit purchases, climate action incentives, and other climate finance flows across all DPGs. This creates a unified payment system for all climate-related transactions.
                         </p>
                     </div>
                     
                     <div class="service-item">
                         <h3>4. Data Exchange & Registry</h3>
                         <p>
-                            A unified registry can connect data from all platforms, enabling cross-platform queries and unified reporting. This creates a single source of truth for climate actions across all tools.
+                            A unified registry can connect data from all DPGs, enabling cross-DPG queries and unified reporting. This creates a single source of truth for climate actions across all tools.
                         </p>
                     </div>
                 </div>
@@ -138,40 +138,40 @@ description: How our Digital Public Goods work together as integrated Digital Pu
                 
                 <h2>Technical Architecture</h2>
                 <p>
-                    All four platforms share common technical foundations that enable integration:
+                    All four DPGs share common technical foundations that enable integration:
                 </p>
                 <ul>
-                    <li><strong>RESTful APIs</strong>: All platforms expose standardized APIs for integration</li>
+                    <li><strong>RESTful APIs</strong>: All DPGs expose standardized APIs for integration</li>
                     <li><strong>Open Standards</strong>: Support for international standards (OAuth2, OpenID Connect, GeoJSON, etc.)</li>
                     <li><strong>Containerized Deployment</strong>: Docker-based deployment enables flexible infrastructure</li>
                     <li><strong>Database Technologies</strong>: PostgreSQL with PostGIS for geospatial data</li>
-                    <li><strong>Open Source</strong>: All platforms are open source, enabling customization and integration</li>
+                    <li><strong>Open Source</strong>: All DPGs are open source, enabling customization and integration</li>
                 </ul>
                 
                 <h2>Implementation Approach</h2>
                 <p>
-                    Countries can implement these platforms in different ways:
+                    Countries can implement these DPGs in different ways:
                 </p>
                 
                 <div class="implementation-options">
                     <div class="option-card">
                         <h3>Standalone Deployment</h3>
                         <p>
-                            Each platform can be deployed independently to address specific needs. This is a good starting point for countries new to digital climate governance.
+                            Each DPG can be deployed independently to address specific needs. This is a good starting point for countries new to digital climate governance.
                         </p>
                     </div>
                     
                     <div class="option-card">
                         <h3>Gradual Integration</h3>
                         <p>
-                            Start with one platform and gradually add integration layers and additional platforms as requirements evolve. This allows for incremental adoption and learning.
+                            Start with one DPG and gradually add integration layers and additional DPGs as requirements evolve. This allows for incremental adoption and learning.
                         </p>
                     </div>
                     
                     <div class="option-card">
                         <h3>Full Integration</h3>
                         <p>
-                            Deploy all platforms with full integration from the start. This provides maximum benefits but requires more upfront planning and resources.
+                            Deploy all DPGs with full integration from the start. This provides maximum benefits but requires more upfront planning and resources.
                         </p>
                     </div>
                 </div>

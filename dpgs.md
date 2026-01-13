@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Our Digital Public Goods
-description: Four open-source platforms for climate governance, carbon markets, and environmental services
+description: Four open-source DPGs for climate governance, carbon markets, and environmental services
 ---
 
 <section class="page-header">
     <div class="container">
         <h1 class="page-title">Our Digital Public Goods</h1>
-        <p class="page-subtitle">Four complementary platforms that form a comprehensive Digital Public Infrastructure for climate action</p>
+        <p class="page-subtitle">Four complementary DPGs that form a comprehensive Digital Public Infrastructure for climate action</p>
     </div>
 </section>
 
@@ -16,7 +16,7 @@ description: Four open-source platforms for climate governance, carbon markets, 
         <div class="content-wrapper">
             <div class="intro-text">
                 <p>
-                    UNDP maintains four open-source platforms that, when integrated, form a comprehensive Digital Public Infrastructure for climate governance. Each platform can operate independently, but their true power emerges when they work together.
+                    UNDP maintains four open-source DPGs that, when integrated, form a comprehensive Digital Public Infrastructure for climate governance. Each DPG can operate independently, but their true power emerges when they work together.
                 </p>
             </div>
             
@@ -170,7 +170,7 @@ description: Four open-source platforms for climate governance, carbon markets, 
             <div class="integration-cta">
                 <h2>See How They Work Together</h2>
                 <p>
-                    Learn how these platforms integrate to form a comprehensive Digital Public Infrastructure for climate action.
+                    Learn how these DPGs integrate to form a comprehensive Digital Public Infrastructure for climate action.
                 </p>
                 <a href="{{ '/integration/' | relative_url }}" class="btn btn-primary">Learn About Integration</a>
             </div>

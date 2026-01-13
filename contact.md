@@ -60,14 +60,14 @@ description: Get in touch with Digital for Planet
                     <div class="support-item">
                         <h3>Demo Sites</h3>
                         <p>
-                            Live demo sites are available for each platform. Contact us to request access and a walkthrough demonstration.
+                            Live demo sites are available for each DPG. Contact us to request access and a walkthrough demonstration.
                         </p>
                     </div>
                     
                     <div class="support-item">
                         <h3>Documentation</h3>
                         <p>
-                            Comprehensive documentation is available for each platform, including setup guides, API documentation, and user manuals.
+                            Comprehensive documentation is available for each DPG, including setup guides, API documentation, and user manuals.
                         </p>
                     </div>
                     
@@ -81,7 +81,7 @@ description: Get in touch with Digital for Planet
                     <div class="support-item">
                         <h3>Implementation Support</h3>
                         <p>
-                            UNDP provides technical guidance and support for countries implementing these platforms. Contact us through your UNDP country office.
+                            UNDP provides technical guidance and support for countries implementing these DPGs. Contact us through your UNDP country office.
                         </p>
                     </div>
                 </div>
