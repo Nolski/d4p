@@ -1,8 +1,8 @@
 # Site Configuration
 title: Digital for Planet
 description: Accelerating Planetary Health with AI and Digital Public Infrastructure
-baseurl: ""
-url: "https://digital4planet.undp.org"
+baseurl: "/d4p"
+url: "https://nolski.github.io"
 email: digital4planet@undp.org
 
 # Build settings
