@@ -605,6 +605,33 @@ body {
 
 .workflow-example ol {
     margin-left: 24px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.example-context {
+    font-style: italic;
+    color: var(--text-medium);
+    background: var(--bg-light);
+    padding: 12px 16px;
+    border-left: 3px solid var(--undp-teal);
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.example-note {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: #F0F7FF;
+    border-left: 3px solid var(--undp-blue);
+    border-radius: 4px;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.example-note strong {
+    color: var(--undp-blue);
 }
 
 .benefits-grid {
